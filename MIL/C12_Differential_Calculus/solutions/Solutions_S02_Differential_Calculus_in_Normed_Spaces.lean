@@ -5,6 +5,7 @@ public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 public import Mathlib.Analysis.Calculus.ContDiff.RCLike
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
+public import Mathlib.Topology.Baire.CompleteMetrizable
 
 
 open Set Filter

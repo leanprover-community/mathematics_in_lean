@@ -1,6 +1,7 @@
 module
 public import Mathlib.GroupTheory.Sylow
 public import Mathlib.GroupTheory.Perm.Cycle.Concrete
+public import Mathlib.GroupTheory.Perm.Closure
 public import Mathlib.GroupTheory.Perm.Subgroup
 public import Mathlib.GroupTheory.PresentedGroup
 

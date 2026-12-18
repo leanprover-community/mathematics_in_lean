@@ -29,9 +29,9 @@ example [Monoid M] (N : Submonoid₁ M) (α : Type) (f : M → α) := f '' N
 example [Monoid M] (N : Submonoid₁ M) (x : N) : (x : M) ∈ N := x.property
 
 
-instance [Monoid M] : PartialOrder (Submonoid₁ M) := .ofSetLike (Submonoid₁ M) M
+instance [Monoid M] : PartialOrder (Submonoid₁ M) := .ofSetLike (Submonoid₁ M)
 
-example [Monoid M] (N P : Submonoid₁ M) : N ≤ P ↔ ∀ x, x ∈ N → x ∈ P := SetLike.le_def
+example [Monoid M] (N P : Submonoid₁ M) : N ≤ P ↔ ∀ x, x ∈ N → x ∈ P := le_iff_mem_imp_mem
 
 
 instance SubMonoid₁Monoid [Monoid M] (N : Submonoid₁ M) : Monoid N where

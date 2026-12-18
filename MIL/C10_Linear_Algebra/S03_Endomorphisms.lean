@@ -38,7 +38,7 @@ example (P Q : K[X]) (h : IsCoprime P Q) (φ : End K V) : ker (aeval φ P) ⊓ k
 
 #check Submodule.add_mem_sup
 #check map_mul
-#check End.mul_apply
+#check mul_apply_eq_comp
 #check LinearMap.ker_le_ker_comp
 
 example (P Q : K[X]) (h : IsCoprime P Q) (φ : End K V) :
